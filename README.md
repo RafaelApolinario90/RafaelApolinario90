@@ -38,6 +38,8 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Cybersecurity](https://camo.githubusercontent.com/af868657cc2f1449c7d7c6de1c3a816d9b1da73a898e28e52934d43c7a35ae67/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f437962657273656375726974792d3030303030303f7374796c653d666f722d7468652d6261646765266c6f676f3d6861636b746865626f78266c6f676f436f6c6f723d677265656e)
+![Linux](https://camo.githubusercontent.com/0b14d158310d582b33a5334216ac5d8070de0f9a4000ec71243c69c41c3dbba1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e75782d4643433632343f7374796c653d666f722d7468652d6261646765266c6f676f3d6c696e7578266c6f676f436f6c6f723d626c61636b)
 
 </div>
 
