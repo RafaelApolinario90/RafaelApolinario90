@@ -50,35 +50,14 @@
 
 ---
 
-## <img src="https://emojis.wiki/emoji-pics-lf/telegram/briefcase-telegram.gif" alt="💼" width="30" height="32"/> Áreas de Interesse  
-- Suporte de TI (IT Support)
-- Help Desk & Service Desk
-- Manutenção de Computadores
-- Hardware e Software
-- Impressoras e Periféricos
-- Sistemas Operacionais Windows
-- Linux (Ubuntu)
-- PowerShell
-- Prompt de Comando (CMD)
-- Redes de Computadores
-- Active Directory
-- Microsoft 365
-- Virtualização
-- Automação com Python
-- Git e GitHub
 
----
 
 ## <img src="https://emojis.wiki/emoji-pics-lf/telegram/books-telegram.gif" alt="📚" width="30" height="32"/> Atualmente em Aprendizado
-- Suporte Técnico
-- Hardware e Software
-- Sistemas Operacionais (Windows e Linux)
-- Redes de Computadores
-- Administração de Sistemas
-- Segurança em TI
-- Troubleshooting (Resolução de Problemas)
-- Atendimento ao Usuário
-- Ferramentas de Linha de Comando (PowerShell, CMD e Linux Terminal)
+- Administração de sistemas Linux
+- Windows e suporte técnico
+- Redes de computadores
+- Segurança da informação
+- PowerShell e automação
 
 ---
 
@@ -109,54 +88,6 @@ Calculadora interativa utilizando Flask e HTML.
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png" alt="Wrench" width="30" height="32" /> Skills Técnicas  
-
-  *Sistemas Operacionais*
-  
-- Windows 10 e Windows 11
-- Linux (Ubuntu)
-  
- *Hardware*
-  
-- Montagem e manutenção de computadores
-- Instalação e configuração de hardware
-- Diagnóstico de problemas
-  
- *Redes*
- 
-- Conceitos de Redes TCP/IP
-- DNS
-- DHCP
-- Ping
-- Traceroute
-- IPConfig
-- Conceitos de VPN
-  
- *Ferramentas*
- 
-- PowerShell
-- Prompt de Comando (CMD)
-- Terminal Linux (Bash)
-- Git
-- GitHub
-- VS Code
-  
- *Suporte*
- 
-- Instalação de programas
-- Configuração de sistemas
-- Troubleshooting
-- Atendimento ao usuário
-- Documentação técnica
-  
- *Conhecimentos Complementares*
- 
-- Python (básico)
-- SQL (básico)
-- Excel
-- Power BI (básico)
-
----
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f331/512.gif" alt="🌱" width="30" height="32"> O que me motiva?
  Sou apaixonado por tecnologia e pela resolução de problemas. Tenho interesse em compreender o funcionamento de sistemas, identificar falhas e oferecer soluções que facilitem o trabalho dos usuários. Estou sempre buscando aprender novas ferramentas, boas práticas e tecnologias para evoluir profissionalmente e construir uma carreira sólida em Suporte de TI.
