@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=1AF705&center=true&vCenter=true&width=650&lines=👋+Olá!+Eu+sou+o+Rafael+Apolinário;📚+Estudante+Suporte+em+TI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=👋+Olá!+Eu+sou+Rafael+Apolinário!;😊+Seja+bem-vindo!;🎓+Formado+em+Análise+e+Desenvolvimento+de+Sistemas)](https://git.io/typing-svg)
 
 <img style="margin-top:2000px" align="right" width="390px" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c83c004e-1370-4756-88e5-4071de797088/dfredg5-0a60e875-646e-4d6c-bb91-73086f012808.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jODNjMDA0ZS0xMzcwLTQ3NTYtODhlNS00MDcxZGU3OTcwODgvZGZyZWRnNS0wYTYwZTg3NS02NDZlLTRkNmMtYmI5MS03MzA4NmYwMTI4MDguZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.lnsMUNg7ATclGioenszRTwXXMFgtF4XG1nId-Sn1NcY">
 
@@ -6,8 +6,8 @@
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9bb_1f3fb/512.gif" alt="🦻" width="20" height="32"> **Pessoa com Deficiência Auditiva (PCD)**  
 <img src="https://media.giphy.com/media/1oF1MaxVOqrgtG4hev/giphy.gif" alt="Round Pushpin" width="20" height="32"> **São Paulo – Brasil**  
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" alt="🎯" width="20" height="32"> Apaixonado por tecnologia, suporte técnico e infraestrutura de TI  
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" alt="💡" width="20" height="32"> Buscando minha primeira oportunidade em **Suporte de TI**, com foco em **Help Desk, Service Desk, Windows, Linux, Redes, Hardware e PowerShell**  
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30e/512.gif" alt="🌎" width="20" height="32"> Acredito que diversidade, colaboração e aprendizado contínuo impulsionam a inovação.
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" alt="💡" width="20" height="32"> Em busca da minha primeira oportunidade profissional em Suporte de TI, Windows, Linux, Redes de Computadores, Hardware e PowerShell.  
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30e/512.gif" alt="🌎" width="20" height="32"> Acredito que a diversidade, a colaboração e o aprendizado contínuo são fundamentais para a inovação e o desenvolvimento profissional.
 
 <br><br><br>
 ---
